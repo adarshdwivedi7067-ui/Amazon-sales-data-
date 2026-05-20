@@ -58,13 +58,3 @@ In the highly competitive e-commerce fashion segment, managing stockouts and opt
 * **Sizing Optimizations:** Focus manufacturing pipelines on high-volume sizes (`M`, `L`, and `XL`), while moving extreme sizes (`4XL+`, `Free Size`) to a pull-based demand model.
 * **Hub-Centric Logistics:** Establish decentralized fulfillment nodes near heavy conversion clusters like Bengaluru, Hyderabad, and Mumbai to reduce transit time and carriage costs.
 * **B2B Expansion:** While retail (B2C) is dominant, look for opportunities to scale bulk corporate B2B purchasing, which currently sits at just 0.68%.
-
----
-
-##  Project Structure
-```text
-├── Data/
-│   └── sales_dataset.csv          # Cleaned Amazon Sales Dataset (128k+ rows)
-├── Dashboard/
-│   └── Amazon_sales.png           # Interactive Dashboard Screenshot/Preview
-└── README.md                      # Executive Summary & Project Documentation
